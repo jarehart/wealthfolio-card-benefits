@@ -1,0 +1,138 @@
+.toolkit .card-preset-credit {
+  margin-block: .75rem;
+  padding: .7rem .85rem;
+  border: 1px solid var(--border, GrayText);
+  border-radius: .4rem;
+}
+.toolkit .card-preset-credit h4 { margin: 0; font-weight: 650; }
+.toolkit .card-preset-credit label.check { margin-block: 0; }
+.toolkit .card-source { margin: .7rem 0 1rem; }
+.toolkit .card-source label { margin: .5rem 0; }
+.toolkit .card-metrics dt { overflow-wrap: anywhere; }
+.toolkit .card-nav { border-bottom: 1px solid var(--border, GrayText); padding-bottom: .65rem; }
+.toolkit .card-nav [aria-pressed="true"] {
+  color: var(--primary-foreground, HighlightText);
+  background: var(--primary, Highlight);
+}
+.toolkit .card-summary-heading {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: .65rem 1rem;
+}
+.toolkit .card-summary-heading h2 { font-size: 1.35rem; }
+.toolkit .card-summary-controls { margin-top: .85rem; }
+.toolkit .card-summary-controls label { flex: 0 1 10rem; }
+.toolkit .card-metrics .card-metric-note { font-size: .86rem; font-weight: 400; }
+.toolkit .card-custom { margin: .65rem 0 1rem; }
+.toolkit label.card-source { max-width: 36rem; margin: .8rem 0; }
+
+.toolkit .reward-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: .75rem;
+  margin: .8rem 0;
+}
+.toolkit .reward-summary section {
+  min-width: 0;
+  padding: .75rem;
+  border-radius: .5rem;
+  background: var(--muted, Canvas);
+}
+.toolkit .reward-summary h3 { font-size: .94rem; }
+.toolkit .reward-amounts, .toolkit .reward-breakdown { padding: 0; margin: 0; list-style: none; }
+.toolkit .reward-amounts li { display: grid; gap: .1rem; margin-top: .6rem; overflow-wrap: anywhere; }
+.toolkit .reward-amounts li + li { border-top: 1px solid var(--border, GrayText); padding-top: .6rem; }
+.toolkit .reward-amounts strong { font-size: 1.2rem; font-variant-numeric: tabular-nums; }
+.toolkit .reward-amounts .muted { font-size: .86rem; }
+.toolkit .reward-breakdown li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .25rem .8rem; }
+.toolkit .reward-breakdown li + li { margin-top: .25rem; }
+.toolkit .benefit-progress {
+  display: block;
+  width: min(9rem, 100%);
+  min-width: 5rem;
+  height: .6rem;
+  margin: .35rem 0 .15rem;
+  accent-color: var(--primary, Highlight);
+}
+
+.toolkit .card-anniversary { margin-bottom: 1rem; padding: .75rem 1rem; border-inline-start: 2px solid var(--border, GrayText); }
+.toolkit .card-anniversary h3 { font-size: 1rem; }
+.toolkit .card-anniversary .toolbar { margin: .35rem 0 0; }
+.toolkit .card-anniversary .toolbar > label { flex: 0 1 10rem; }
+
+.toolkit .earn-transactions {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+  min-width: 0;
+}
+
+.toolkit .earn-transaction-filters {
+  align-items: end;
+}
+
+.toolkit .earn-manual-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.25rem;
+}
+
+.toolkit .earn-manual-filter input {
+  width: auto;
+}
+
+.toolkit .earn-transaction-table {
+  max-height: 30rem;
+}
+
+.toolkit .earn-rate-editor {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.toolkit .earn-transactions > label {
+  max-width: 26rem;
+}
+
+.toolkit .earn-transactions h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.toolkit .earn-rules {
+  padding: 0.75rem;
+  border: 1px solid var(--border, GrayText);
+  border-radius: 0.45rem;
+  overflow-wrap: anywhere;
+}
+
+.toolkit .earn-rule-list {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0;
+  margin: 0.65rem 0 0;
+  list-style: none;
+}
+
+.toolkit .earn-rule-list > li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem 0.8rem;
+  padding: 0.55rem 0;
+  border-top: 1px solid var(--border, GrayText);
+}
+
+.toolkit .earn-rule-list .toolbar {
+  margin: 0;
+}
+
+.toolkit .earn-rule-preview ul {
+  padding-inline-start: 1.3rem;
+}

@@ -1,0 +1,56 @@
+{
+  "id": "family-toolkit-card-benefits",
+  "name": "Credit Card Benefits Tracker",
+  "version": "0.1.0",
+  "description": "Track posted statement credits, rewards balances, and perk usage.",
+  "author": "jarehart",
+  "main": "dist/addon.js",
+  "sdkVersion": "3.14.1",
+  "minWealthfolioVersion": "3.14.1",
+  "enabled": true,
+  "contributes": {
+    "routes": [
+      {
+        "id": "card-benefits"
+      }
+    ],
+    "links": {
+      "sidebar": [
+        {
+          "id": "card-benefits",
+          "route": "card-benefits",
+          "label": "Card Benefits",
+          "icon": "credit-card",
+          "order": 104
+        }
+      ]
+    }
+  },
+  "hostDependencies": {
+    "react": "^19.2.0"
+  },
+  "permissions": [
+    {
+      "category": "accounts",
+      "functions": [
+        "getAll"
+      ],
+      "purpose": "Choose a credit-card account in the active profile."
+    },
+    {
+      "category": "spending",
+      "functions": [
+        "getContext",
+        "getCategories"
+      ],
+      "purpose": "Choose Spending categories for card earning rules and check which cards are enrolled."
+    },
+    {
+      "category": "activities",
+      "functions": [
+        "searchCashActivities"
+      ],
+      "purpose": "Find posted statement credits for a selected card and date range."
+    }
+  ]
+}
